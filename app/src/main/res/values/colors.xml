@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet ungu–biru modern -->
+    <color name="primary">#5E60CE</color>      <!-- Ungu kebiruan -->
+    <color name="primary_dark">#4C4FC1</color>
+    <color name="primary_light">#B8C0FF</color>
+
+    <color name="accent">#48BFE3</color>       <!-- Biru cerah -->
+    <color name="accent_dark">#38A3C9</color>
+
+    <color name="bg_gray">#F5F5FA</color>      <!-- Background lembut -->
+    <color name="card_bg">#FFFFFFFF</color>
+
+    <color name="text_primary">#22223B</color>
+    <color name="text_secondary">#6C6C80</color>
+
+    <color name="delete_red">#FF4B5C</color>
+
+    <!-- Wajib lama -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">@color/primary</color>
+    <color name="purple_700">@color/primary_dark</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

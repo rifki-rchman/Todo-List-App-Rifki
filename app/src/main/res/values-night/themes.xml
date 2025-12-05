@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema utama aplikasi -->
+    <style name="Theme.Apitodo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary</item>
+
+        <!-- Ripple/touch feedback -->
+        <item name="android:colorControlHighlight">@color/primary_light</item>
+        <item name="android:colorAccent">@color/accent</item>
+
+        <!-- Dialog Material modern -->
+        <item name="materialAlertDialogTheme">@style/Theme.Apitodo.Dialog</item>
+    </style>
+
+    <!-- Style khusus MaterialAlertDialog -->
+    <style name="Theme.Apitodo.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/Dialog.Rounded</item>
+    </style>
+
+    <!-- Dialog dengan sudut rounded -->
+    <style name="Dialog.Rounded" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>
